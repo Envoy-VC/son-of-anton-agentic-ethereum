@@ -37,7 +37,7 @@
     "@goat-sdk/plugin-opensea": "^0.1.4",
     "@goat-sdk/plugin-superfluid": "^0.1.6",
     "@goat-sdk/wallet-viem": "^0.2.8",
-    "@langchain/core": "^0.3.38",
+    "@langchain/core": "^0.3.80",
     "@langchain/langgraph": "^0.2.44",
     "@langchain/mistralai": "^0.2.0",
     "@langchain/ollama": "^0.1.5",
